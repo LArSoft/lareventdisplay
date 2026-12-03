@@ -247,8 +247,8 @@ fcldir	product_dir	job
 #
 ####################################
 product		version		qual	flags		<table_format=2>
-larreco		v11_00_00	-
-nuevdb		v1_10_00	-
+larreco		v11_00_01	-
+nuevdb		v1_10_01	-
 cetmodules	v3_27_04	-	only_for_build
 end_product_list
 ####################################
